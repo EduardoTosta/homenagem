@@ -1,0 +1,47 @@
+/* =====================================================
+   PROJETO LEGADO
+   Configuração Geral
+===================================================== */
+
+const Memorial = {
+  person: {
+    name: "Laurindo Tanaka Tosta",
+
+    birth: "20/02/1950",
+    death: "31/12/2023",
+
+    subtitle:
+      "Uma vida construída com dedicação, amor e histórias que merecem ser lembradas.",
+
+    quote: "As pessoas partem. O amor permanece. As histórias continuam.",
+
+    biography: {
+      title: "Quem foi Laurindo",
+
+      introduction:
+        "A história de Laurindo Tanaka Tosta será contada aqui, com carinho, através das memórias de sua família.",
+
+      paragraphs: [
+        "Em breve, este espaço reunirá os capítulos de uma vida marcada por histórias, encontros e lembranças que permanecem vivas.",
+
+        "Cada memória acrescentada aqui ajudará a preservar não apenas os acontecimentos de sua trajetória, mas também aquilo que tornou sua presença única para tantas pessoas.",
+      ],
+    },
+    location: "",
+  },
+
+  hero: {
+    images: ["assets/images/hero/1.jpeg", "assets/images/hero/2.jpeg"],
+
+    interval: 3000,
+  },
+
+  site: {
+    title: "Memorial Digital",
+
+    description:
+      "Um memorial digital criado para preservar histórias, memórias e o legado de uma vida.",
+
+    footer: "Criado com carinho pela família.",
+  },
+};

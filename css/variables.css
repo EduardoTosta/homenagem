@@ -1,0 +1,111 @@
+/* =====================================================
+   MEMORIAL - LAURINDO TANAKA TOSTA
+   Variables
+===================================================== */
+
+:root {
+  /* ===========================
+       COLORS
+    ============================ */
+
+  --color-background: #f6f3ee;
+  --color-surface: #ffffff;
+
+  --color-text: #2f2c28;
+  --color-text-light: #6f675f;
+
+  --color-primary: #7b614b;
+  --color-secondary: #b99976;
+
+  --color-border: #ddd5ca;
+
+  --color-overlay: rgba(25, 22, 20, 0.45);
+
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* ===========================
+       TYPOGRAPHY
+    ============================ */
+
+  --font-title: "Cormorant Garamond", serif;
+  --font-body: "Inter", sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.9rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.15rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2.3rem;
+  --font-size-3xl: 3.5rem;
+  --font-size-4xl: 5rem;
+
+  --line-height: 1.8;
+
+  /* ===========================
+       WEIGHTS
+    ============================ */
+
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* ===========================
+       SPACING
+    ============================ */
+
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 6rem;
+  --space-2xl: 8rem;
+  --space-3xl: 10rem;
+
+  /* ===========================
+       CONTAINER
+    ============================ */
+
+  --container-width: 1180px;
+
+  --container-padding: 24px;
+
+  /* ===========================
+       RADIUS
+    ============================ */
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --radius-xl: 40px;
+
+  /* ===========================
+       SHADOWS
+    ============================ */
+
+  --shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+  --shadow-medium: 0 20px 60px rgba(0, 0, 0, 0.12);
+
+  /* ===========================
+       TRANSITIONS
+    ============================ */
+
+  --transition-fast: 0.25s ease;
+
+  --transition-medium: 0.45s ease;
+
+  --transition-slow: 0.8s ease;
+
+  /* ===========================
+       Z-INDEX
+    ============================ */
+
+  --z-background: -1;
+  --z-default: 1;
+  --z-overlay: 10;
+  --z-menu: 100;
+  --z-modal: 1000;
+}

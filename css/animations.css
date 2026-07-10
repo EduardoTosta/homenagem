@@ -1,0 +1,146 @@
+/* =====================================================
+   PROJETO LEGADO
+   Animations
+===================================================== */
+
+/* =====================================================
+   INTRO STATE
+===================================================== */
+
+body.intro-open {
+  overflow: hidden;
+}
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+#intro {
+  opacity: 1;
+  visibility: visible;
+
+  transition:
+    opacity 0.9s ease,
+    visibility 0.9s ease;
+}
+
+#intro.is-leaving {
+  opacity: 0;
+  visibility: hidden;
+
+  pointer-events: none;
+}
+
+/* =====================================================
+   HERO INITIAL STATE
+===================================================== */
+
+.hero .hero-label,
+.hero #hero-name,
+.hero .hero-years,
+.hero .hero-subtitle,
+.hero .scroll-indicator {
+  opacity: 0;
+
+  transform: translateY(24px);
+}
+
+/* =====================================================
+   HERO LABEL
+===================================================== */
+
+.hero.is-revealed .hero-label {
+  animation: hero-content-reveal 0.8s ease 0.15s forwards;
+}
+
+/* =====================================================
+   HERO NAME
+===================================================== */
+
+.hero.is-revealed #hero-name {
+  animation: hero-content-reveal 1s ease 0.35s forwards;
+}
+
+/* =====================================================
+   HERO YEARS
+===================================================== */
+
+.hero.is-revealed .hero-years:not([hidden]) {
+  animation: hero-content-reveal 0.8s ease 0.6s forwards;
+}
+
+/* =====================================================
+   HERO SUBTITLE
+===================================================== */
+
+.hero.is-revealed .hero-subtitle {
+  animation: hero-content-reveal 0.9s ease 0.75s forwards;
+}
+
+/* =====================================================
+   HERO SCROLL INDICATOR
+===================================================== */
+
+.hero.is-revealed .scroll-indicator {
+  animation: hero-content-reveal 0.8s ease 1s forwards;
+}
+
+/* =====================================================
+   CONTENT REVEAL
+===================================================== */
+
+@keyframes hero-content-reveal {
+  from {
+    opacity: 0;
+
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* =====================================================
+   HERO IMAGE REVEAL
+===================================================== */
+
+.hero-media {
+  transform: scale(1.03);
+
+  transition: transform 2.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero.is-revealed .hero-media {
+  transform: scale(1);
+}
+
+/* =====================================================
+   REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+
+    animation-duration: 0.01ms !important;
+
+    animation-iteration-count: 1 !important;
+
+    transition-duration: 0.01ms !important;
+  }
+
+  .hero .hero-label,
+  .hero #hero-name,
+  .hero .hero-years,
+  .hero .hero-subtitle,
+  .hero .scroll-indicator {
+    opacity: 1;
+
+    transform: none;
+  }
+}

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Memorial Digital</title>
+
+    <meta
+      name="description"
+      content="Um memorial digital criado para preservar histórias, memórias e o legado de uma vida."
+    />
+
+    <meta name="theme-color" content="#F6F3EE" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <!-- =========================
+         INTRO
+    ========================== -->
+
+    <section id="intro">
+      <div class="intro-content">
+        <span class="intro-small"> Em memória de </span>
+
+        <h1 id="intro-name"></h1>
+
+        <p id="intro-subtitle"></p>
+
+        <button id="enter-site" class="btn" type="button">Entrar</button>
+      </div>
+    </section>
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <header id="hero" class="hero" aria-labelledby="hero-name">
+      <!-- Slideshow -->
+      <div class="hero-media" aria-hidden="true">
+          <img
+            id="hero-image-current"
+            class="hero-image"
+            src=""
+            alt=""
+          />
+
+          <img
+            id="hero-image-next"
+            class="hero-image"
+            src=""
+            alt=""
+          />
+        </div>
+      </div>
+
+      <!-- Camadas visuais -->
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <!-- Conteúdo -->
+      <div class="hero-content">
+        <span class="hero-label"> Em memória de </span>
+
+        <h1 id="hero-name"></h1>
+
+        <p id="hero-years" class="hero-years" hidden></p>
+
+        <p id="hero-subtitle" class="hero-subtitle"></p>
+
+        <button
+          id="scroll-to-memorial"
+          class="scroll-indicator"
+          type="button"
+          aria-label="Continuar para a história"
+        >
+          <img src="assets/icons/arrow-down.svg" alt="" aria-hidden="true" />
+        </button>
+      </div>
+    </header>
+
+    <!-- =========================
+         CONTEÚDO
+    ========================== -->
+
+    <main id="memorial">
+      <!-- SOBRE -->
+
+      <section
+        id="about"
+        class="section about"
+        aria-labelledby="about-title"
+      >
+        <div class="container">
+
+          <header class="section-header about-header">
+            <span class="section-tag">
+              História
+            </span>
+
+            <h2 id="about-title"></h2>
+          </header>
+
+          <div class="about-layout">
+
+            <div class="about-introduction">
+              <p id="about-introduction"></p>
+            </div>
+
+            <div
+              id="about-biography"
+              class="about-biography"
+            ></div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TIMELINE -->
+
+      <section id="timeline" class="section fade-section">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag"> Linha do Tempo </span>
+
+            <h2>Uma vida em capítulos</h2>
+          </header>
+
+          <div id="timeline-container"></div>
+        </div>
+      </section>
+
+      <!-- GALERIA -->
+
+      <section id="gallery" class="section fade-section">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag"> Fotografias </span>
+
+            <h2>Memórias eternizadas</h2>
+          </header>
+
+          <div id="gallery-grid" class="gallery-grid"></div>
+        </div>
+      </section>
+
+      <!-- HISTÓRIAS -->
+
+      <section id="stories" class="section fade-section">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag"> Recordações </span>
+
+            <h2>Histórias que permanecem</h2>
+          </header>
+
+          <div id="stories-container"></div>
+        </div>
+      </section>
+
+      <!-- VÍDEOS -->
+
+      <section id="videos" class="section fade-section">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag"> Vídeos </span>
+
+            <h2>Momentos especiais</h2>
+          </header>
+
+          <div id="videos-container"></div>
+        </div>
+      </section>
+
+      <!-- ÁUDIOS -->
+
+      <section id="audio" class="section fade-section">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-tag"> Voz </span>
+
+            <h2>Recordações em áudio</h2>
+          </header>
+
+          <div id="audio-container"></div>
+        </div>
+      </section>
+
+      <!-- LEGADO -->
+
+      <section id="legacy" class="section fade-section">
+        <div class="container">
+          <blockquote id="legacy-quote"></blockquote>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer id="footer">
+      <div class="container">
+        <p id="footer-text"></p>
+      </div>
+    </footer>
+
+    <!-- =========================
+         LIGHTBOX
+    ========================== -->
+
+    <div id="lightbox" aria-hidden="true"></div>
+
+    <!-- =========================
+     SCRIPTS
+    ========================== -->
+
+    <script src="js/config.js"></script>
+    <script src="js/utils.js"></script>
+
+    <script src="js/intro.js"></script>
+    <script src="js/hero.js"></script>
+    <script src="js/about.js"></script>
+
+    <!-- main.js sempre por último -->
+    <script src="js/main.js"></script>
+</html>
