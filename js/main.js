@@ -18,6 +18,8 @@ function init() {
 
   runStep("initializeIntro", () => initializeIntro());
 
+  runStep("renderTimeline", renderTimeline);
+
   console.log("✅ Inicialização concluída");
 }
 
