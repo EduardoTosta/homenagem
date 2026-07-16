@@ -57,5 +57,18 @@ const Memorial = {
 
       location: "",
     },
+
+    {
+      year: "1948",
+      title: "O início de uma história",
+
+      description: "Aqui ficará a descrição daquele momento da vida.",
+
+      image: "assets/images/timeline/1948.jpg",
+
+      caption: "Fotografia de época.",
+
+      location: "",
+    },
   ],
 };
