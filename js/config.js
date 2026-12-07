@@ -31,7 +31,14 @@ const Memorial = {
   },
 
   hero: {
-    images: ["assets/images/hero/1.jpeg", "assets/images/hero/2.jpeg"],
+    images: [
+      "assets/images/hero/HERO1.jpg",
+      "assets/images/hero/HERO2.jpg",
+      "assets/images/hero/HERO3.jpg",
+      "assets/images/hero/HERO4.jpeg",
+      "assets/images/hero/HERO5.jpg",
+      "assets/images/hero/HERO6.jpeg",
+    ],
 
     interval: 3000,
   },
