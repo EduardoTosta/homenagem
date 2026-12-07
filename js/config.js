@@ -7,7 +7,7 @@ const Memorial = {
   person: {
     name: "Laurindo Tanaka Tosta",
 
-    birth: "20/02/1950",
+    birth: "07/11/1950",
     death: "31/12/2023",
 
     subtitle:
